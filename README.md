@@ -215,4 +215,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/akashdeepgarg402013-prog/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/akashdeepgarg402013-prog/LeetCode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
