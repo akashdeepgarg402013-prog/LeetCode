@@ -219,5 +219,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/akashdeepgarg402013-prog/LeetCode/tree/master/0175-combine-two-tables) |
+| [1587-bank-account-summary-ii](https://github.com/akashdeepgarg402013-prog/LeetCode/tree/master/1587-bank-account-summary-ii) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/akashdeepgarg402013-prog/LeetCode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 <!---LeetCode Topics End-->
